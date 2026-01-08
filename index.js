@@ -14,7 +14,7 @@ const app = express();
 
 
 app.use(cors({
-    origin: 'https://695fd9728d19b0000729d918--techstorego.netlify.app',
+    origin: 'https://techstorego.netlify.app',
     credentials: true
 }))
 
