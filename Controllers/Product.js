@@ -29,6 +29,7 @@ exports.addProduct = async (req, res) => {
 // ---------------------
 exports.getProducts = async (req, res) => {
     try {
+    
         const allProducts = await ProductsSchema.find();
         res.status(200).send({ msg: "list of products", allProducts });
     } catch (error) {
